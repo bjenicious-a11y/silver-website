@@ -5,7 +5,7 @@
   "sourceName": "MetalCharts (international silver spot price in INR)",
   "sourceUrl": "https://metalcharts.org",
   "unit": "INR per kg, 999 fine silver, estimated India rate before GST",
-  "updatedAt": "2026-12-04T05:29:04.575Z",
+  "updatedAt": "2026-12-07T15:30:31.931Z",
   "locations": {
     "india": {
       "name": "India",
@@ -173,6 +173,10 @@
         {
           "date": "2026-12-04",
           "rate999PerKg": 151528
+        },
+        {
+          "date": "2026-12-07",
+          "rate999PerKg": 155202
         }
       ]
     }
